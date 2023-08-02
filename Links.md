@@ -6,3 +6,4 @@
 - [App samples](https://github.com/cytoscape/cytoscape-app-samples)
 - [Google group](https://groups.google.com/g/cytoscape-app-dev)
 - [Cytoscape gh orga](https://github.com/cytoscape)
+- [Old wiki developer guide](http://wikiold.cytoscape.org/Cytoscape_3/AppDeveloper)
