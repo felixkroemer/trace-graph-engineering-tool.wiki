@@ -8,3 +8,4 @@
 - [Cytoscape gh orga](https://github.com/cytoscape)
 - [Old wiki developer guide](http://wikiold.cytoscape.org/Cytoscape_3/AppDeveloper)
 - [Tutorials (using reveal.js)](https://github.com/cytoscape/cytoscape-tutorials/wiki)
+- [Karaf Documentation](https://karaf.apache.org/manual/latest/)
