@@ -7,7 +7,7 @@
 - [Google group](https://groups.google.com/g/cytoscape-app-dev)
 - [Cytoscape gh orga](https://github.com/cytoscape)
 - [Old wiki developer guide](http://wikiold.cytoscape.org/Cytoscape_3/AppDeveloper)
-- [Tutorials (using reveal.js)](https://github.com/cytoscape/cytoscape-tutorials/wiki)
+- [Tutorials (using reveal.js slides)](https://github.com/cytoscape/cytoscape-tutorials/wiki)
 - [Karaf Documentation](https://karaf.apache.org/manual/latest/)
 - [Snapshot Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_snapshots:org%2Fcytoscape)
 - [Releases Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_releases)
