@@ -12,3 +12,6 @@
 - [Karaf Documentation](https://karaf.apache.org/manual/latest/)
 - [Snapshot Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_snapshots:org%2Fcytoscape)
 - [Releases Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_releases)
+
+* Misc
+[Shared name <-> name; Shared interaction <-> interaction relation](https://groups.google.com/g/cytoscape-helpdesk/c/kQT4cV5zK40)
