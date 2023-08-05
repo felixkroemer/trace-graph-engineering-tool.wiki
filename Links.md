@@ -1,5 +1,6 @@
 - [Cytoscape Home](https://cytoscape.org/index.html)
 - [App Ladder](https://github.com/cytoscape/cytoscape/wiki//Cytoscape-App-Ladder)
+  - [App Dev Tutorial from Ladder](http://www.cgl.ucsf.edu/home/scooter/Cytoscape3DevTut/slides.pdf)
 - [Wiki](https://github.com/cytoscape/cytoscape/wiki)
 - [3.10.0 javadoc](https://cytoscape.org/javadoc/current_release/)
 - [Code snippets (cookbook)](http://wikiold.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_3_App_Cookbook)
