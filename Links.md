@@ -1,3 +1,5 @@
+# Links
+
 - [Cytoscape Home](https://cytoscape.org/index.html)
 - [App Ladder](https://github.com/cytoscape/cytoscape/wiki//Cytoscape-App-Ladder)
   - [App Dev Tutorial from Ladder](http://www.cgl.ucsf.edu/home/scooter/Cytoscape3DevTut/slides.pdf)
@@ -13,5 +15,6 @@
 - [Snapshot Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_snapshots:org%2Fcytoscape)
 - [Releases Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_releases)
 
-* Misc
-[Shared name <-> name; Shared interaction <-> interaction relation](https://groups.google.com/g/cytoscape-helpdesk/c/kQT4cV5zK40)
+# Misc
+
+* [Shared name <-> name; Shared interaction <-> interaction relation](https://groups.google.com/g/cytoscape-helpdesk/c/kQT4cV5zK40)
