@@ -1,4 +1,4 @@
-# Links
+# Cytoscape
 
 - [Cytoscape Home](https://cytoscape.org/index.html)
 - [App Ladder](https://github.com/cytoscape/cytoscape/wiki//Cytoscape-App-Ladder)
@@ -14,6 +14,12 @@
 - [Karaf Documentation](https://karaf.apache.org/manual/latest/)
 - [Snapshot Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_snapshots:org%2Fcytoscape)
 - [Releases Repo](https://nrnb-nexus.ucsd.edu/#browse/browse:cytoscape_releases)
+
+# OSGI
+- [OSGI working group website](https://www.osgi.org/)
+  - [Docs](https://docs.osgi.org/)
+- [Karaf](https://karaf.apache.org/)
+  - [Docs](https://karaf.apache.org/manual/latest/)
 
 # Misc
 
